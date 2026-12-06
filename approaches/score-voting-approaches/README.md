@@ -1,83 +1,63 @@
 ---
 description: >-
-  Comparing different score voting approaches that could be used for making
-  network and treasury decisions within Web3 ecosystems
+  The choices involved in setting up score voting, and the approach recommended
+  for Web3 networks.
 ---
 
-# Score voting approaches
+# Designing score voting
 
-There are a number of score voting approaches that were highlighted in the voting approach comparison. These scoring approaches can be better understood by breaking down how points could be allocated and used by voters and what voting options could exist. These approach comparisons have helped to identify some of the more suitable score voting approaches that a Web3 ecosystem might want to consider. The comparisons mainly focus on decisions where there are multiple proposals and a single proposal or multiple proposals are being selected.
-
-
-
-**Points allocation approaches**
-
-The following compares the different ways that voters could be allocated points that they would then use to vote on proposals. A single point per proposal emerged as one of the most effective approaches for maximising simplicity and speed for voting whilst also being a more resilient solution for preventing bad actors from getting an advantage.
-
-{% content-ref url="points-allocation-approaches/" %}
-[points-allocation-approaches](points-allocation-approaches/)
-{% endcontent-ref %}
+[Score voting](../voting-approaches/score-voting.md) scored highest of the voting approaches, but there are many ways to set it up. Breaking it into its parts, how points are given out, which options voters can choose and how winners are decided, shows which designs suit a Web3 network best. The comparisons focus mainly on decisions with several proposals, where one or more are selected.
 
 
 
-**Score voting options approaches**
+## Allocating points
 
-Voting options determine how a voter is able to allocate their points and voting power. Points could be allocated to approval or disapproval options or a combination of the two. For both decision based and proposal based points allocation approaches the combination of approval and disapproval voting options can be problematic as it can give bad actors an edge by being able to downvote competing proposals. Due to this approval and disapproval only options are preferred for voting systems that need to scale to a very large audience as they can be more effective at preventing bad actors from gaining an advantage in the decision process due to other people's voting behaviours.
-
-* **Approval option only** - Points can only be allocated to an approval option. This is a simple and quick voting approach for voters. A big benefit of this approach is that for single point allocation approaches it prevents bad actors from getting any advantage over honest voting behaviour.
-* **Disapproval option only** - Points can only be allocated to a disapproval option. A disapproval option has similar advantages and disadvantages as an approval only option. A disapproval option approach could be effective in situations when there are more fillable positions than there are submitted proposals. In these situations it might make more sense for voters to disapprove the worst proposals rather than voting on a larger number of proposals that they need to approve.
-* **Approval & disapproval options** - Points can be allocated to either an approval or a disapproval option. This slightly increases the voting time required as now voters need to consider both upvoting and downvoting the proposals. This approach is more expressive as it enables voters to indicate which proposals they approve or disapprove of. The main problem with having approval and disapproval options is that bad actors would be incentivised to downvote any competing proposal which can give them more influence with their voting power. Normal voting behaviour wouldn’t counteract malicious voting behaviour. Approval & disapproval voting could be suitable in situations where the voters are public or there is more confidence that voters will not vote maliciously against other proposals.
+Voters could be given different numbers of points to spend on proposals, either for each proposal or for the whole decision. [Points allocation approaches compared](points-allocation-approaches/) scores seven ways of doing this. A single point per proposal came out as one of the most effective: it keeps voting simple and quick, and stops bad actors gaining an advantage from how other people vote.
 
 
 
-**Victory condition approaches**
+## Voting options
 
-Points could be aggregated in a few different ways to determine the winning proposals. A total score approach that only has a single voting option would be the most effective at preventing game theory risks. Due to this a total score approach with only approval or disapproval voting would be preferred to prevent these game theory issues.
+Voting options decide how voters can use their points and voting power: to approve proposals, to disapprove them, or both. Whether points are given per decision or per proposal, allowing both approval and disapproval gives bad actors an edge, because they can vote down competing proposals. Approval-only or disapproval-only options are therefore better for voting systems that need to work for very large numbers of people.
 
-* **Total score** - An approval only voting option would not be at risk from bad actors as the score is only improved by any point that is allocated. If there was both an approval and disapproval option then the total score could be negatively influenced by bad actors who disapprove of any of the competing proposals.
-* **Average score** - Has game theory risks for any multiple points approaches as bad actors could allocate the minimum points to a proposal just to drag the average score down.
-* **Median score** - Has game theory risks for any multiple points approaches as bad actors could allocate the minimum points to a proposal just to drag the median score down.
-
-
-
-**Applying the score voting examples to these approaches**
-
-The different score systems listed in the voting approaches analysis have been mapped to the score voting approaches that have been outlined above:
-
-{% content-ref url="applying-the-score-voting-examples-to-these-approaches.md" %}
-[applying-the-score-voting-examples-to-these-approaches.md](applying-the-score-voting-examples-to-these-approaches.md)
-{% endcontent-ref %}
+* **Approval only.** Points can only be used to approve proposals. This is simple and quick for voters, and with a single point per proposal it gives bad actors no advantage over honest voters.
+* **Disapproval only.** Points can only be used to disapprove proposals. This has similar strengths and weaknesses to approval only. It could suit decisions with more positions to fill than proposals submitted, where it is easier to reject the worst proposals than to approve a long list.
+* **Approval and disapproval.** Points can be used either way. This is more expressive but takes slightly longer, because voters consider both. Its main problem is that bad actors have every reason to vote down competing proposals, which increases their influence, and honest voting does not cancel this out. It could suit decisions where voters are public, or where there is more confidence that they will not vote maliciously.
 
 
 
-## Suggested score voting approach
+## Deciding the winners
+
+Points can be added up in different ways to decide which proposals win. A total score with a single voting option is the most effective at preventing tactical voting, so a total score with approval-only or disapproval-only voting is preferred.
+
+* **Total score.** With approval only, bad actors cannot harm other proposals, because every point can only raise a score. With both approval and disapproval, bad actors can lower the scores of competing proposals.
+* **Average score.** With multiple points, bad actors can give a proposal the minimum score just to drag its average down.
+* **Median score.** With multiple points, bad actors can give a proposal the minimum score just to drag its median down.
+
+[How common score voting systems are built](applying-the-score-voting-examples-to-these-approaches.md) shows which of these choices well-known score voting systems use.
 
 
 
-**Initial suggestion**
-
-The score voting approaches that have been compared led to the following suggested approach:
-
-* **Single point per proposal** - Voters would allocate a single point towards the proposals that they approve. This approach is simple and quick for voters. It also prevents bad actors from getting more influence over the decision due to certain voting behaviours as everyone would always be applying their full voting power.
-* **Approval option only** - Voters would only be able to select an approval option to prevent bad actors from downvoting all other proposals apart from their own.
-* **Total score** - The winning condition for this approach would be determined by the proposals that have the highest total score.
+## Recommended approach
 
 
 
-**Score voting approach improvement ideas**
+**Starting point**
 
-The initial suggested score voting approach has a few key problems that could be addressed. The first is that the suggested approach is far less expressive for voters than alternative points allocation approaches. Voters would struggle to share the intensity of their preferences. It is also not effective for sharing dissenting opinions. A few improvement ideas can be explored to help remedy these problems:
+The comparisons point to a simple starting point:
 
-{% content-ref url="voting-approach-improvement-ideas.md" %}
-[voting-approach-improvement-ideas.md](voting-approach-improvement-ideas.md)
-{% endcontent-ref %}
+* **A single point per proposal.** Voters give one point to each proposal they approve. This is simple and quick, and stops bad actors gaining influence from how others vote, because everyone always uses their full voting power.
+* **Approval only.** Voters can only approve proposals, so bad actors cannot vote down every proposal but their own.
+* **Total score.** The proposals with the highest total scores win.
 
 
 
-**Suggested score voting approach**
+**Improving the starting point**
 
-After applying the suggested improvement ideas with the initial suggestion an updated suggestion can be documented. Expressive approval voting with decision disapprovals could be an effective score voting approach for Web3 ecosystems to adopt at scale:
+The starting point has weaknesses. Voters cannot show how strongly they feel, and there is no good way to register disagreement. [Ideas for improving score voting](voting-approach-improvement-ideas.md) explores ways to fix this.
 
-{% content-ref url="expressive-approval-voting-with-decision-disapprovals.md" %}
-[expressive-approval-voting-with-decision-disapprovals.md](expressive-approval-voting-with-decision-disapprovals.md)
-{% endcontent-ref %}
+
+
+**The final approach**
+
+Adding those improvements to the starting point gives [expressive approval voting with decision disapprovals](expressive-approval-voting-with-decision-disapprovals.md), an approach a Web3 network could use at scale.

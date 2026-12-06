@@ -1,39 +1,49 @@
 ---
-description: Quadratic allocation approach for per decision points allocation approaches
+description: >-
+  Each extra point on the same proposal costs more than the last. Score: 12 out
+  of 20.
 ---
 
 # Quadratic allocation
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/maximum-points-quadratic.png" alt="" width="80"><figcaption></figcaption></figure></div>
 
-**Overview**
-
-A quadratic allocation approach means that the cost of allocating more points to a single proposal increases quadratically. Voters could allocate their points on one proposal or across multiple proposals. This approach can be effective for encouraging people to spread their points across multiple proposals whilst also not forcing them to do so.
+With a quadratic allocation, the cost of giving more points to the same proposal rises quadratically. Voters can still put their points on one proposal or spread them across several, but they are encouraged, not forced, to spread them.
 
 
 
-**High accuracy & expressiveness (Score - 4)**
+## Scores
 
-Voters are still able to express their exact preferences when allocating their points across multiple proposals. The voter is encouraged to spread their votes across numerous proposals due to the fact that they will diminish their own voting power if they consolidate points on a single proposal. This approach can be effective for encouraging people to not consolidate their points to just one or a few proposals; however it does so by punishing the voters that do consolidate their allocated points. This could be problematic for certain voting behaviours where a voter only has the time and capacity to vote on a few proposals or when they don’t necessarily agree with the other proposals. A benefit of this approach is it encourages voters to compare proposals to allocate points between them which can help with increasing the accuracy of the result as a larger proportion of voters might choose to allocate their points across more proposals.
-
-
-
-**High voter complexity (Score - 2)**
-
-The voter needs to consider how they allocate their points and how much of their voting power they are willing to lose if they want to consolidate any of their allocated points across any of their preferred proposals. If voters don’t want to lose their voting power they would need to allocate their points evenly across many proposals. This could make voting more complex as the voter would need to identify a number of proposals they can equally support which might not exist in that decision. In those situations a voter is forced to dilute their voting power by consolidating their points across fewer proposals that they do approve of. The concern for loss of voting power would be a constant complexity that a voter needs to take into account with every voting decision.
-
-
-
-**Low time required (Score - 4)**
-
-Voters can allocate their points however they like however due to the loss of points from using a quadratic allocation approach the voters would likely need to spend more time considering how they spread their points across their preferred proposals to improve their usage of their voting power in the decision.
+| Factor                      | Score            | Why                                                                |
+| --------------------------- | ---------------- | ------------------------------------------------------------------ |
+| Accuracy and expressiveness | 4                | Encourages comparing proposals, but penalises concentrated support |
+| Voting complexity           | 2                | Voters must keep weighing the voting power they lose               |
+| Time required to take part  | 4                | Some extra thought about how to spread points                      |
+| Game theory risk            | 2                | Bad actors can submit many proposals to spread their own points    |
+| **Total**                   | **12 out of 20** |                                                                    |
 
 
 
-**High game theory risks (Score - 2)**
+## Accuracy and expressiveness: High
 
-If a bad actor has enough voting power to influence a decision by consolidating their vote on a single proposal they could still do that however with quadratic allocations this is not very likely due to the increasing loss of voting power from consolidating points. One incentive that a quadratic approach creates for bad actors is to create as many proposals as needed to then allocate their points across them. Increasing the number of proposals to match the amount of points they need to allocate would maximise the impact of their allocated points. If normal voting behaviour had a number of voters that partially or fully consolidated their points across a small number of proposals the bad actors could be given an advantage as their usage of points could be more effective at influencing an outcome as their points could be spread across multiple proposals they submitted. If voters were instead spreading their points across a wide range of proposals this could give bad actors another reason to ensure they have a large number of proposals submitted as they might be allocated some of these points from normal voting behaviour. Voters that feel encouraged to vote in this way to maximise the usage of their voting power may be doing so even though they don’t have enough capacity or interest in reading all of the submitted proposals in enough depth. This behaviour could be another positive outcome for bad actors as they could receive more points due to this. Voters that spread their points out too thin across many proposals could create an opportunity for bad actors to slightly consolidate their points to improve those proposals chances of succeeding.
+Voters can still express exactly what they prefer when spreading points across proposals. Because concentrating points on one proposal reduces their voting power, voters are encouraged to spread their points. It does this by penalising those who concentrate their support, which is a problem for voters who only have time to consider a few proposals, or who do not support the others. A benefit is that voters are encouraged to compare proposals as they share out their points, which can make outcomes more accurate.
 
 
 
-**Total score = 12 / 20**
+## Voting complexity: High
+
+Voters have to weigh how much voting power they are willing to lose to concentrate points on a proposal they prefer. To avoid losing any, they must spread their points evenly across many proposals, and there may not be enough proposals they can support equally. Otherwise they must accept losing some voting power. This concern applies to every vote.
+
+
+
+## Time required to take part: Low
+
+Voters can allocate their points however they like, but because concentrating points costs voting power, they will probably spend more time deciding how to spread their points to make the best use of it.
+
+
+
+## Game theory risk: High
+
+A bad actor with enough voting power can still concentrate it on one proposal, though this is unlikely to pay off because of the voting power lost. Instead, quadratic allocation encourages bad actors to submit many proposals, so they can spread their own points across them without losing voting power.
+
+If honest voters concentrate their points on a few proposals, bad actors who spread theirs across their own proposals use their points more effectively. If honest voters instead spread their points widely, bad actors have another reason to submit many proposals, as some of those points may land on them. Voters who spread their points to make full use of their voting power may do so without the time or interest to read every proposal properly, which helps bad actors further. And when voters spread their points too thinly, bad actors can concentrate theirs slightly to improve their own proposals' chances.

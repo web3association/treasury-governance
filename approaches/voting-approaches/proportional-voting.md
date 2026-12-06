@@ -1,43 +1,50 @@
 ---
-description: Proportional voting approach for voting systems
+description: >-
+  The outcome is shared out in proportion to the votes each proposal receives.
+  Score: 4 out of 15.
 ---
 
 # Proportional voting
 
 <div align="left"><figure><img src="../../.gitbook/assets/proportional-voting.png" alt="" width="150"><figcaption></figcaption></figure></div>
 
-**Overview**
-
-The outcome from the vote is allocated based on the proportional number of votes that each proposal receives.
+With proportional voting, the outcome is shared out in proportion to the votes each proposal receives.
 
 
 
-**Example proportional voting systems**
+## Example voting systems
 
-* **Party-List Proportional Representation (Closed List)** - Voters select a party rather than ranking individual candidates. The seats are then allocated to parties proportionally based on the votes received, and the party determines which candidates take the seats.
-* **Mixed-Member Proportional Representation (MMP)** - Voters typically have two votes: one for a candidate in a single-member district and one for a party list. The party list vote determines the proportional allocation of seats, but it does not involve ranking candidates. This voting system combines proportional representation and first-past-the-post elements. It aims for more strict proportionality and may increase the total number of seats to ensure that the distribution of seats closely matches the proportion of votes that each party receives.
-* **Additional Member System (AMS)** - Similar voting system to MMP however this voting system looks to strike a balance between direct local representation and overall proportionality and generally works using a fixed number of seats.
-
-
-
-**Very low binary decision suitability (Score - 1)**
-
-A proportional voting approach is not suitable for a simple binary decision. A yes or no outcome is required which means a proportional outcome would not be relevant as it would be the equivalent of a majority decision outcome.
+* **Party-list proportional representation (closed list):** voters choose a party rather than individual candidates. Seats are shared between parties in proportion to their votes, and each party decides who takes its seats.
+* **Mixed-member proportional representation (MMP):** voters usually have two votes, one for a candidate in their district and one for a party list. The party vote decides each party's share of seats. It combines proportional representation with first-past-the-post, and may add seats so the result closely matches each party's share of the vote.
+* **Additional member system (AMS):** similar to MMP, but balances local representation with overall proportionality and usually uses a fixed number of seats.
 
 
 
-**Very low single selection decision suitability (Score - 1)**
+## Scores
 
-The example use cases that are listed for single selection decisions are not well suited for a proportional voting approach as all of these examples are looking for a single outcome from the decision and not a proportional one. Most of these decisions couldn’t have multiple winning outcomes using a proportional allocation.
-
-
-
-**Low multiple selection decision suitability (Score - 2)**
-
-* **Accuracy & expressiveness** - Proportional voting would make sense in situations where people are voting on different groups of contributors or delegated representatives that they prefer. Then the allocation of budget or voting power those groups receive is based on the proportion of the voting power they receive from voters. The problem with this is it encourages party politics where voters receive less expressiveness to pick the individuals they prefer. If individuals are selected by voters then a plurality system would be more effective or a score or ranking based on that helps to better capture the intensity of each voter's preferences for different candidates. A proportional outcome might not be as suitable for the decision examples listed as the other approaches.
-* **Time required to participate** - The time required to participate could be similar to other score based voting approaches as the voter would indicate the groups they prefer and what proportion of their voting power should be allocated to them.
-* **Voting complexity** - The main complexity with proportional voting is the issues with accepting a proportional outcome and how that might not be an effective approach for many multiple selection decisions. It also might even be problematic for selecting delegated representatives and contributors as it gives the decision of who will be selected within that proportional outcome to the group itself or it would require a further round of voting. This centralises part of the decision making process for who actually gets selected.
+| Factor                                  | Score           | Why                                                     |
+| --------------------------------------- | --------------- | ------------------------------------------------------- |
+| Binary decision suitability             | 1               | A yes-or-no outcome cannot be proportional              |
+| Single selection decision suitability   | 1               | Only one outcome can win                                |
+| Multiple selection decision suitability | 2               | Can suit choosing groups, but centralises who is chosen |
+| **Total**                               | **4 out of 15** |                                                         |
 
 
 
-**Total score = 4 / 15**
+## Binary decision suitability: Very low
+
+A binary decision needs a yes or no outcome, so a proportional outcome is not relevant: it amounts to a majority decision.
+
+
+
+## Single selection decision suitability: Very low
+
+The example single selection decisions all need one outcome, not a proportional one. Most could not have several winning outcomes shared out in proportion.
+
+
+
+## Multiple selection decision suitability: Low
+
+* **Accuracy and expressiveness:** proportional voting makes sense when people vote for groups of contributors or delegated representatives, with each group's budget or voting power in proportion to its votes. But it encourages party politics and gives voters less say over which individuals are chosen. When voters choose individuals, plurality voting, or scoring or ranking that captures how strongly people feel, works better. A proportional outcome suits the example decisions less well than the other approaches.
+* **Time required to take part:** similar to score voting, as voters indicate which groups they prefer and what share of their voting power each should get.
+* **Voting complexity:** a proportional outcome is not a good fit for many multiple selection decisions. Even when choosing representatives and contributors, it leaves each group to decide who fills its share, or needs another round of voting, which centralises part of the decision.

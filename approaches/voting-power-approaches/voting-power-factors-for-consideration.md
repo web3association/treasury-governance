@@ -1,30 +1,39 @@
-# Voting power factors for consideration
+---
+description: >-
+  The three factors each voting power approach is scored against, and what earns
+  a high or low score.
+---
 
-The [methodology](https://docs.treasuries.io/analysis/approach-comparison-methodology) used for this approach comparison is documented separately.
+# How voting power approaches are scored
 
-
-
-**Execution & scaling complexity**
-
-* **Description** - How voting power is calculated and distributed between voters can influence the amount of complexity there is to execute and scale a voting process. Many Web3 ecosystems will be looking to adopt a voting power approach that they can feasibly scale to millions of users.
-* **Maximum score** - 5, Very important. Replacing existing governance systems with emerging Web3 ecosystem technology will require solutions that can be feasibly executed and that can scale to handle millions of users.
-* **Scoring questions** - How complex is the voting power approach to execute? Can the approach be fully automated or does it require moderation? Can voters abuse or game the system in anyway to increase their voting power? Is it likely the voting power approach can scale and remain legitimate, secure and robust over the long term?
-* **Scoring** - Low complexity is good (Score - 5). High complexity is bad (Score - 1).
+Each voting power approach is scored out of 5 against the three factors below. All three are treated as very important, so the highest possible total is 15. Income and funding approaches are scored the same way, and the [comparison method](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/running-and-improving-a-treasury/how-approaches-are-compared) is described in full.
 
 
 
-**Fairness for network decisions**
+## Execution and scaling complexity
 
-* **Description** - Network parameter changes can impact the entire networks user base. Network changes could lead to big improvements or catastrophic failures for these emerging ecosystems. Voting power could consider the wealth, usage and contributions someone has made to maintain and improve the network. Any adopted approaches will determine who has the most influence in network parameter decisions.
-* **Maximum score** - 5, Very important. These decisions can be of vital importance for the network. Making sure that users are treated fairly will be an important part of scaling these ecosystems to handle a large population of users. If the voting power approach is biased or unfair then people may decide to join or start another network.
-* **Scoring questions** - Are people treated equally and fairly when voting power is calculated? Is the voting power approach suitable for network parameter decisions? Is the voting power approach egalitarian or does it result in certain people being disadvantaged? Is anyone excluded from the voting process who should be able to participate? Is participation permissionless?
-* **Scoring** - High fairness is good (Score - 5). Low fairness is bad (Score - 1).
+How voting power is calculated and shared out affects how hard a voting system is to run and to scale. Many Web3 networks will want an approach that can work for millions of users.
+
+* **Why it matters:** replacing existing governance systems with Web3 technology needs approaches that can actually be run, and that scale to millions of users.
+* **Questions asked:** How complex is the approach to run? Can it be fully automated, or does it need moderation? Can voters game it to increase their voting power? Can it scale and stay legitimate, secure and robust over the long term?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.
 
 
 
-**Fairness for treasury decisions**
+## Fairness for network decisions
 
-* **Description** - Treasury decisions are concerned with how an ecosystem gathers and deploys its own assets to maintain and improve the network. Voting power needs to take into account who has contributed towards this treasury and how that voting power should be fairly distributed across the users of the network.
-* **Maximum score** - 5, Very important. It is highly important that users are treated fairly when voting power is calculated and distributed as this will determine how treasury funds will get spent. The ecosystem may want to respect who has contributed towards that treasury as those contributors could move their usage and contributions to another ecosystem if they are disadvantaged by the voting power approach.
-* **Scoring questions** - Are people treated equally and fairly when voting power is calculated? Is the voting power approach suitable for treasury decisions? Is the voting power approach egalitarian or does it result in certain people being disadvantaged? Is anyone excluded from the voting process who should be able to participate? Is participation permissionless?
-* **Scoring** - High fairness is good (Score - 5). Low fairness is bad (Score - 1).
+Changes to network parameters affect every user, and can lead to big improvements or serious failures. Voting power could reflect the wealth, usage and contributions people bring to the network, and the approach chosen decides who has the most influence.
+
+* **Why it matters:** treating users fairly is essential for a network to grow. If the approach is biased or unfair, people may leave for another network or start their own.
+* **Questions asked:** Are people treated equally and fairly? Is the approach suitable for network decisions? Does it disadvantage some people? Is anyone excluded who should be able to take part? Can anyone take part without needing permission?
+* **Scoring:** high fairness scores 5, and low fairness scores 1.
+
+
+
+## Fairness for treasury decisions
+
+Treasury decisions cover how a network raises and spends its own assets to maintain and improve itself. Voting power needs to take account of who has paid into the treasury.
+
+* **Why it matters:** voting power decides how treasury funds are spent. People who have paid into the treasury may take their usage and contributions elsewhere if the approach treats them unfairly.
+* **Questions asked:** Are people treated equally and fairly? Is the approach suitable for treasury decisions? Does it disadvantage some people? Is anyone excluded who should be able to take part? Can anyone take part without needing permission?
+* **Scoring:** high fairness scores 5, and low fairness scores 1.

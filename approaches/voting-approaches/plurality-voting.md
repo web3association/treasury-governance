@@ -1,46 +1,53 @@
 ---
-description: Plurality voting based approach for voting systems
+description: >-
+  The proposal with the most votes wins, even without a majority. Score: 9 out
+  of 15.
 ---
 
 # Plurality voting
 
 <div align="left"><figure><img src="../../.gitbook/assets/plurality-voting.png" alt="" width="150"><figcaption></figcaption></figure></div>
 
-**Overview**
-
-The proposal with the most votes wins, regardless of whether they achieve a majority.
+With plurality voting, the proposal with the most votes wins, whether or not it has a majority.
 
 
 
-**Example plurality voting systems**
+## Example voting systems
 
-* **First-Past-The-Post (FPTP)** - The proposal with the most votes wins, even if it doesn’t have a majority.
-* **Block Voting** - Voters have as many votes as there are positions to be filled. The proposals with the most votes will fill the available positions.
-* **Single Non-Transferable Vote (SNTV)** - Each voter casts one vote in a multi-option decision. The proposals with the most votes will fill any available positions.
-* **Limited Voting** - Each voter has fewer votes than the number of positions that need to be filled. The proposals with the most votes fill the available positions. This voting system is also a type of proportional based voting.
-
-
-
-**Very low binary decision suitability (Score - 1)**
-
-The simple execution of these voting approaches with just two voting options and one winner would turn these voting approaches into majority ones. A plurality voting approach is not a suitable match for a simple binary decision. Due to this the time required and voting complexity are not highly relevant to consider.
+* **First-past-the-post (FPTP):** the proposal with the most votes wins, even without a majority.
+* **Block voting:** voters have as many votes as there are positions to fill, and the proposals with the most votes fill them.
+* **Single non-transferable vote (SNTV):** each voter casts one vote in a decision with several positions, and the proposals with the most votes fill them.
+* **Limited voting:** each voter has fewer votes than there are positions to fill, and the proposals with the most votes fill them. This is also a form of proportional voting.
 
 
 
-**High single selection decision suitability (Score - 4)**
+## Scores
 
-* **Accuracy & expressiveness** - For some decisions there could be a large number of potential number based voting options that are relevant to decisions around taxation amount, token supply, inflation rate or lock up periods as some examples. For these decisions there is likely not a right or wrong answer and instead a set of trade offs and preferences. In these situations it could be more difficult to expect a majority based outcome and this can increase the reason to adopt a plurality based voting system. Plurality voting approaches could be effective in situations where the number of options could be large and diversity in voter preferences could be high. Where plurality approaches could be lacking is due to the fact they don’t take into account the intensity of voters preferences. In certain situations a proportional outcome could also be more beneficial than an outright winner using a plurality voting approach.
-* **Time required to participate** - This approach should take the least amount of time due to the fact that a majority isn’t required for a proposal to win. This means that voters would just select the options they prefer and an outcome could be reached from that single voting round.
-* **Voting complexity** - These voting approaches would be one of the least complex out of the other approaches as votes are simple yes or no decisions on whether to vote on a proposal. Plurality voting doesn’t require voters to rank or score the available options, voting is very simple with this approach. The complexity also doesn’t greatly increase as the number of voting options increases.
-
-
-
-**High multiple selection decision suitability (Score - 4)**
-
-* **Accuracy & expressiveness** - Voters would be able to select any of the proposals that they prefer. Expressiveness would be limited as voters would only be able to indicate the proposals they support but not the intensity in which they prefer them.
-* **Time required to participate** - Voters would just need to select the options they prefer and would not need to rank and understand every proposal to participate in the decision.
-* **Voting complexity** - The complexity would only linearly grow as the number of options increases. Voters would not be required to review every proposal. Voters would only need to read and understand the proposals that they want to review and when they have the capacity to do so.
+| Factor                                  | Score           | Why                                                              |
+| --------------------------------------- | --------------- | ---------------------------------------------------------------- |
+| Binary decision suitability             | 1               | With two options and one winner, it becomes majority voting      |
+| Single selection decision suitability   | 4               | Quick and simple, but cannot show how strongly people feel       |
+| Multiple selection decision suitability | 4               | Voters back the proposals they choose without reviewing them all |
+| **Total**                               | **9 out of 15** |                                                                  |
 
 
 
-**Total score = 9 / 15**
+## Binary decision suitability: Very low
+
+With only two options and one winner, plurality voting becomes majority voting, so it is not a suitable choice for a binary decision. Time and complexity are therefore not relevant.
+
+
+
+## Single selection decision suitability: High
+
+* **Accuracy and expressiveness:** some decisions, such as setting a tax rate, coin supply, inflation rate or lock-up period, could have many possible numeric options. There is often no right answer, only trade-offs and preferences, so a majority may be hard to reach. Plurality voting works well when there are many options and preferences vary widely. Its weakness is that it ignores how strongly people feel, and sometimes a proportional outcome would serve better than a single winner.
+* **Time required to take part:** this should be the quickest approach, because no majority is needed. Voters choose the options they prefer, and a single round produces an outcome.
+* **Voting complexity:** one of the least complex approaches. Voters simply say yes or no to each proposal, with no ranking or scoring, and complexity barely grows as the number of options increases.
+
+
+
+## Multiple selection decision suitability: High
+
+* **Accuracy and expressiveness:** voters can choose any proposals they support, but can only show which ones, not how strongly they support them.
+* **Time required to take part:** voters only choose the options they prefer, without needing to rank or understand every proposal.
+* **Voting complexity:** complexity grows only in line with the number of options. Voters need only read the proposals they want to review, when they have time.

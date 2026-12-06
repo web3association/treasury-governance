@@ -1,45 +1,49 @@
 ---
 description: >-
-  Listing the different factors that will be considered for each maximum
-  proposal allocation approach
+  The four factors each points allocation approach is scored against, and what
+  earns a high or low score.
 ---
 
-# Points allocation factors for consideration
+# How points allocation approaches are scored
 
-The [methodology](https://docs.treasuries.io/analysis/approach-comparison-methodology) used for this approach comparison is documented separately.
-
-
-
-**Accuracy & expressiveness**
-
-* **Description** - Decisions need to have accurate outcomes and voters want to be able to express their exact opinions and preferences.
-* **Importance score** - 5, Very important. A loss in expressiveness and accuracy can lead to decision outcomes that do not fairly represent the preferences and opinions of the voters. Poor voting approaches could also prevent important information from being shared that could better inform future decision making.
-* **Scoring questions -** How does the points allocation approach impact how voters are able to express their exact preferences and opinions? What accuracy in outcome could this lead to?
-* **Scoring** - High accuracy & expressiveness is good (Score - 5). Low accuracy and expressiveness is bad (Score - 1).
+Each points allocation approach is scored out of 5 against the four factors below. All four are treated as very important, so the highest possible total is 20. Income and funding approaches are scored the same way, and the [comparison method](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/running-and-improving-a-treasury/how-approaches-are-compared) is described in full.
 
 
 
-**Voting complexity**
+## Accuracy and expressiveness
 
-* **Description** - The number of points a voter has to allocate can influence the complexity of the voting process.
-* **Importance score** - 5, Very important. Increases in voting complexity could lead to a reduction in participation. Voters might not have enough capacity to vote on many proposals if the complexity is too high.
-* **Scoring questions -** How complex is it for a voter to make a decision with the points allocation approach? Does the decision complexity change as the number of points to allocate increase or decrease?
-* **Scoring** - Low complexity is good (Score - 5). High complexity is bad (Score - 1).
+Decisions need accurate outcomes, and voters want to express exactly what they think and prefer.
 
-
-
-**Time required to participate**
-
-* **Description** - The number of points a voter has to allocate could influence how long it takes for a voter to become familiar with a voting process and also how long it takes them to vote in each decision.
-* **Importance score** - 5, Very important. Reducing the time required to participate in voting will be very important for maximising the amount of people that can feasibly participate due to their own time constraints. The larger the number of voters there are, the more important this factor becomes.
-* **Scoring questions -** How long would it take for someone to participate and allocate their points in a decision? What happens if there are many decisions that use this approach?
-* **Scoring** - Low time required is good (Score - 5). High time required is bad (Score - 1).
+* **Why it matters:** losing expressiveness and accuracy can lead to outcomes that do not fairly reflect what voters want. A poor approach can also stop useful information being shared that could improve future decisions.
+* **Questions asked:** How does the approach affect voters' ability to express exactly what they prefer? How accurate an outcome could it lead to?
+* **Scoring:** high accuracy and expressiveness scores 5, and low accuracy and expressiveness scores 1.
 
 
 
-**Game theory risks**
+## Voting complexity
 
-* **Description** - Voters could use their allocated points in a way that gives bad actors an advantage in the voting process. The differences in how people vote could create opportunities for bad actors to gain an advantage in the decision process.
-* **Importance score** - 5, Very important. Making a robust voting process at scale will need to think about how it can prevent bad actors from abusing the voting process due to how they can allocate their points when voting and how they can take advantage of people's voting behaviours.
-* **Scoring questions -** How could bad actors take advantage of the voting process based on how different voters may behave? Could bad actors be given an advantage if people vote in a certain way?
-* **Scoring** - Low risk is good (Score - 5). High risk is bad (Score - 1).
+The number of points a voter has to allocate affects how complex voting is.
+
+* **Why it matters:** more complex voting can reduce participation. Voters may not have the capacity to vote on many proposals if voting is too complex.
+* **Questions asked:** How complex is it for a voter to decide with this approach? Does that change as the number of points grows or shrinks?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.
+
+
+
+## Time required to take part
+
+The number of points can affect how long it takes to learn the voting process and to vote in each decision.
+
+* **Why it matters:** reducing the time needed to vote is essential for letting as many people as possible take part. The more voters there are, the more this matters.
+* **Questions asked:** How long would it take to allocate points in a decision? What happens if many decisions use this approach?
+* **Scoring:** little time scores 5, and a lot of time scores 1.
+
+
+
+## Game theory risk
+
+How people use their points could give bad actors an advantage. Differences in how people vote can create openings for bad actors to gain extra influence over a decision.
+
+* **Why it matters:** a voting process used at scale must stop bad actors abusing it, both through how they allocate their own points and by exploiting other people's voting habits.
+* **Questions asked:** How could bad actors take advantage of how different voters behave? Could they gain an advantage if people vote in a certain way?
+* **Scoring:** low risk scores 5, and high risk scores 1.

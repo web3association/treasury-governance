@@ -1,39 +1,47 @@
 ---
-description: Multiple points per decision based points allocation approach
+description: >-
+  Voters get a fixed number of points for each decision, such as 100 or 1,000.
+  Score: 13 out of 20.
 ---
 
 # Multiple points per decision
 
 <div align="left"><figure><img src="../../../.gitbook/assets/points-per-decision.png" alt="" width="80"><figcaption></figcaption></figure></div>
 
-**Overview**
-
-Everyone is given the same number of points to allocate. The points allocation is a single fixed number. It is not based on any information about the voter, their voting power or any other part of the decision. Some example points allocations could be 10 points, 100 points or 500 points.
+With this approach, every voter gets the same fixed number of points for each decision, such as 10, 100 or 500. The number does not depend on the voter, their voting power or anything else about the decision.
 
 
 
-**High accuracy & expressiveness (Score - 4)**
+## Scores
 
-A multiple points per decision approach would mean that each voter gets the same number of points to allocate in every decision. A large number of points could be effective at giving voters a highly expressive way to allocate their voting power across a wide range of proposals. The main problem with this approach is that the number of fillable positions can change in each decision. For decisions that have a large number of fillable positions the number of points that a voter receives to allocate might not be sufficient to enable voters to express their preferences.
-
-
-
-**Moderate voting complexity (Score - 3)**
-
-The voting process would be the same for every decision which helps to reduce the complexity for voters and make it easier to learn and use this approach repeatedly. The main complexity with this approach is the number of proposals submitted could change drastically between decisions. In these situations it might be more challenging to allocate the same number of points across a changing amount of proposals each time.
-
-
-
-**Moderate voting time required (Score - 3)**
-
-Voters would become familiar with the number of points to allocate, however for each decision they would need to compare the proposals to make a decision on how to allocate a single set of points between them. They would need to consider how many proposals they are going to approve and how they intend to split the points between the proposals they are going to approve.
+| Factor                      | Score            | Why                                                            |
+| --------------------------- | ---------------- | -------------------------------------------------------------- |
+| Accuracy and expressiveness | 4                | Expressive, but points may run short in large decisions        |
+| Voting complexity           | 3                | The same points each time, but the number of proposals changes |
+| Time required to take part  | 3                | Voters must compare proposals to share out their points        |
+| Game theory risk            | 3                | Thinly spread points help bad actors                           |
+| **Total**                   | **13 out of 20** |                                                                |
 
 
 
-**Moderate game theory risks (Score - 3)**
+## Accuracy and expressiveness: High
 
-Bad actors could benefit from voting behaviour where voters dilute their voting power by allocating their points across more proposals than there are fillable positions. This behaviour can help to increase the intensity of the bad actors' voting power on influencing the decision outcome as they could benefit from using all of their full voting power on their own proposals.
+Every voter gets the same points in every decision. A large number of points lets voters spread their voting power very expressively. The main problem is that the number of positions changes between decisions, so in decisions with many positions, voters may not have enough points to express their preferences.
 
 
 
-**Total score = 13 / 20**
+## Voting complexity: Moderate
+
+The process is the same for every decision, which keeps it simple and easy to learn. The difficulty is that the number of proposals can change greatly between decisions, making it harder to spread the same points across a changing number of proposals.
+
+
+
+## Time required to take part: Moderate
+
+Voters get used to the number of points, but in each decision they must compare proposals to decide how to share out one set of points, including how many proposals to back and how to split their points between them.
+
+
+
+## Game theory risk: Moderate
+
+Bad actors benefit when voters spread their points across more proposals than there are positions to fill, because bad actors can use their full voting power on their own proposals.

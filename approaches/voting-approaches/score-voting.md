@@ -1,57 +1,64 @@
 ---
-description: Score based voting approach for voting systems
+description: >-
+  Voters give each proposal a score, showing how strongly they feel. Score: 15
+  out of 15.
 ---
 
 # Score voting
 
 <div align="left"><figure><img src="../../.gitbook/assets/score-voting.png" alt="" width="150"><figcaption></figcaption></figure></div>
 
-**Overview**
-
-Score based voting systems, also known as evaluative or cardinal voting systems, allow voters to express the intensity of their preferences by assigning a score to each proposal. Instead of choosing a single proposal or ranking proposals in order of preference, voters rate each proposal independently on a predetermined scale.
+Score voting, also known as evaluative or cardinal voting, lets voters show how strongly they feel by giving each proposal a score. Instead of choosing one proposal or ranking them, voters rate each proposal on its own against a set scale. [Designing score voting](../score-voting-approaches/) explores how to set it up.
 
 
 
-**Example score based voting systems**
+## Example voting systems
 
-* **Approval Voting** - Voters can vote for (approve) as many proposals as they like. The proposals with the most approvals win.
-* **Disapproval Voting (Veto Voting)** - Voters can vote against (veto) as many proposals as they like. The proposals with the fewest negative votes win.
-* **Balanced Approval Voting** - Voters can vote "yes" or "no" on each proposal. The final outcome is determined by calculating the net approval (yes votes minus no votes) for each proposal.
-* **Score Voting (Range Voting)** - Voters score each proposal on a scale (e.g., 0 to 5). The proposals with the highest total score win.
-* **Majority Judgment** - Voters grade each proposal on a scale (e.g., Excellent, Good, Fair, Poor, Very Poor). The proposal with the highest median grade wins.
-* **Spend Voting -** Voters have a certain number of votes they can distribute as they see fit. Voters can only spend their points once. A flexible number of votes is another variant that is occasionally used that enables voters to decide the total number of votes they want to allocate.
-* **Average Voting** - Each voter selects a numerical value, and the outcome is determined by calculating the average (mean) of all the votes.
-* **Median Voting** - Each voter selects a numerical value, and the outcome is determined by finding the median (the middle value when all votes are ordered from lowest to highest).
-* **Cumulative Voting** - Voters have multiple votes that they can distribute among one or more proposals as they choose. The proposals with the most votes win. The number of votes that can be distributed is often tied to the number of positions that are being filled.
-* **Quadrating Voting** - Voters are given a budget of credits that they can use to buy votes for proposals. The cost of each additional vote for a proposal increases quadratically, meaning the cost of a vote is equal to the number of votes squared.
-* **Conviction Voting -** Voters allocate points to candidates over time, reflecting the strength of their conviction. Voting participants can continuously express their support or opposition to proposals. A proposal's voting power could increase or decrease based on changes in voter support. The proposal with the most points at a given decision threshold wins.
-* **Weighted Voting** - Votes are weighted based on certain criteria, such as the number of shares held in a company, the population of a constituency, or other factors that assign different voting power to different voters. This approach is also a type of plurality based voting system.
-* **STAR Voting (Score Then Automatic Runoff)** - Voters score each candidate, such as from 0 to 5, and the top two candidates enter an automatic runoff. The candidate preferred by the majority wins in the runoff. This approach is also a type of preference based voting system.
-
-
-
-**Very high binary decision suitability (Score - 5)**
-
-* **Accuracy & expressiveness** - A score based voting system could be a highly effective voting approach for a binary decision as it could capture the intensity of someone's preference. For instance if a scale of 1 to 4 was used someone could express their degree of confidence in their decision where 1 and 2 are disapproval outcomes with 1 being the highest intensity of disapproval and 3 and 4 are approval outcomes where 4 is the highest intensity of approval. Score voting could be one of the most effective approaches for increasing voter expressiveness.
-* **Time required to participate** - Score voting would be slightly more time consuming for voters as they would be able to express a more exact opinion. However this is still a simple approach as the voter still only has one proposal to consider and then only needs to indicate a score so the time required would not be much higher than a simple binary voting approach.
-* **Voting complexity** - No complex comparisons or ranking is involved and instead the voter is always just considering a single proposal and deciding on what score to give that proposal. The complexity is only slightly higher than a simple yes or no binary voting approach however the advantage is that the voting expressiveness is much higher.
+* **Approval voting:** voters approve as many proposals as they like, and the proposals with the most approvals win.
+* **Disapproval voting (veto voting):** voters vote against as many proposals as they like, and the proposals with the fewest votes against win.
+* **Balanced approval voting:** voters vote yes or no on each proposal, and the outcome is decided by net approval: yes votes minus no votes.
+* **Score voting (range voting):** voters score each proposal on a scale, such as 0 to 5, and the proposals with the highest total score win.
+* **Majority judgement:** voters grade each proposal, such as excellent, good, fair, poor or very poor, and the proposal with the highest median grade wins.
+* **Spend voting:** voters have a number of votes to distribute as they wish, and can spend each only once. In one variant, voters choose how many votes to use.
+* **Average voting:** each voter chooses a number, and the outcome is the average of all the votes.
+* **Median voting:** each voter chooses a number, and the outcome is the middle value when all the votes are put in order.
+* **Cumulative voting:** voters have several votes to share between one or more proposals, and the proposals with the most votes win. The number of votes is often tied to the number of positions being filled.
+* **Quadratic voting:** voters have a budget of credits to buy votes for proposals. Each extra vote for the same proposal costs more: the cost is the number of votes squared.
+* **Conviction voting:** voters allocate points to proposals over time, reflecting the strength of their conviction, and can change their support at any time. The proposal with the most points when a decision threshold is reached wins.
+* **Weighted voting:** votes are weighted by criteria such as shares held in a company or the population of a constituency. This is also a form of plurality voting.
+* **STAR voting (score then automatic runoff):** voters score each proposal, such as from 0 to 5, and the top two go to an automatic runoff, which the proposal preferred by most voters wins. This is also a form of preference voting.
 
 
 
-**Very high single selection decision suitability (Score - 5)**
+## Scores
 
-* **Accuracy & expressiveness** - A high level of accuracy and expressiveness can be achieved with score based voting as voters are able to indicate their intensity of preference using different scores. Score based voting could be more effective than preference based voting in situations where the voting options are very different from each other as in these situations it can be more difficult to compare and rank these proposals accurately. A voter would be able to express a similar amount of preference to multiple options if they wanted to.
-* **Time required to participate** - Using a score based approach means that voters can select and score any of the options they want to and can choose to ignore the remaining ones. As the voter doesn’t need to compare every single proposal with other proposals this approach is effective for minimising the amount of time required for a voter to participate. For instance they could decide to just vote on a small handful of options and might prefer to leave the rest. Voters would be able to decide themselves how much time they want to spend on voting and would still be able to accurately share their preferences towards the proposals they did have time and capacity to read.
-* **Voting complexity** - The complexity for score based voting remains low for a single selection decision with multiple options as the scores will be aggregated to generate a fair outcome. The voter doesn’t need to rank or compare every voting option which helps to limit the complexity involved in voting.
-
-
-
-**Very high multiple selection decision suitability (Score - 5)**
-
-* **Accuracy & expressiveness** - Voters could allocate their points to whichever proposals they believe are the most important. Voters can be highly expressive about their exact opinions which could be that they heavily prefer one proposal over others or that they equally prefer a number of proposals over the rest. This allocation of votes should be effective at accurately determining which proposals should be selected in a multiple selection decision.
-* **Time required to participate** - Voters are not forced to read and understand every proposal in the decision process to participate. They can express their preferences towards the proposals that they have read. Voters would decide themselves how much time they want to spend voting. The amount of time required would be slightly higher than a plurality voting system as the voters would also need to indicate the level of preference they have for each proposal through the score that they allocate to each proposal.
-* **Voting complexity** - Voters do not need to rank and compare every proposal to participate in voting. They roughly need to make comparisons to indicate their intensity of preference towards each proposal as this will determine the score they allocate to each proposal. The voter can allocate equal scores to similar proposals they prefer or they could rank them by incrementing the score as their preference increases. The complexity is slightly higher than plurality systems due to the allocation of scores to proposals, however this comes with the benefit of creating a more accurate and highly expressive voting system.
+| Factor                                  | Score            | Why                                                        |
+| --------------------------------------- | ---------------- | ---------------------------------------------------------- |
+| Binary decision suitability             | 5                | Captures how strongly people feel with little extra effort |
+| Single selection decision suitability   | 5                | Expressive, and voters can skip options they have not read |
+| Multiple selection decision suitability | 5                | Voters back several proposals as strongly as they wish     |
+| **Total**                               | **15 out of 15** |                                                            |
 
 
 
-**Total score = 15 / 15**
+## Binary decision suitability: Very high
+
+* **Accuracy and expressiveness:** score voting can capture how strongly someone feels about a yes-or-no decision. On a scale of 1 to 4, for example, 1 and 2 could mean disapproval and 3 and 4 approval, with 1 and 4 the strongest. It is one of the most effective ways to make voting more expressive.
+* **Time required to take part:** slightly slower than a simple yes-or-no vote, since voters give a more exact opinion, but they still consider just one proposal and pick a score.
+* **Voting complexity:** there is no comparing or ranking. Voters consider one proposal and choose a score. It is only slightly more complex than a yes-or-no vote, and much more expressive.
+
+
+
+## Single selection decision suitability: Very high
+
+* **Accuracy and expressiveness:** voters can show how strongly they feel through their scores. Score voting can work better than preference voting when the options are very different from each other and hard to rank, and voters can give several options similar scores.
+* **Time required to take part:** voters score the options they choose and can ignore the rest, without comparing every proposal. They decide how much time to spend, and can still give accurate views on the proposals they had time to read.
+* **Voting complexity:** stays low, because scores are added up to produce a fair outcome, and voters do not need to rank or compare every option.
+
+
+
+## Multiple selection decision suitability: Very high
+
+* **Accuracy and expressiveness:** voters can give their points to whichever proposals they think matter most, whether they strongly prefer one or like several equally. This should accurately determine which proposals are selected.
+* **Time required to take part:** voters do not have to read every proposal to take part, and can score only those they have read. It takes slightly longer than plurality voting, because voters also show how strongly they prefer each proposal.
+* **Voting complexity:** voters do not have to rank every proposal, only roughly compare them to decide their scores. They can give similar proposals equal scores, or rank them by score. It is slightly more complex than plurality voting, but more accurate and much more expressive.

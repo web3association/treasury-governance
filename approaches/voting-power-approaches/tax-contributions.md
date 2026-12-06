@@ -1,33 +1,44 @@
 ---
-description: Tax contribution based approach for determining voting power
+description: >-
+  Voting power depends on how much tax someone has paid to the network. Score:
+  14 out of 15.
 ---
 
 # Tax contributions
 
 <div align="left"><figure><img src="../../.gitbook/assets/voting-power-tax-contributions.png" alt="" width="150"><figcaption></figcaption></figure></div>
 
-**Overview**
-
-Tax contribution based voting power is determined based on the amount of tax a person has contributed to the network. Tax contributions could be described as a form of tax timocracy. Tax contributions towards a network's treasury become an increasingly relevant form of voting power over the long term as the network will eventually rely on the transaction fees to maintain itself and optionally these contributions could fund an ecosystem treasury.
+With tax contributions, voting power depends on how much tax someone has paid to the network. It is sometimes described as a tax timocracy. Over the long term, a network relies on tax to pay for its maintenance and to fund its treasury, so tax paid becomes an increasingly relevant measure of who supports it. That tax can come from a [network coin tax](https://app.gitbook.com/s/ZoHfKJYKPW9AnonUHAUO/approaches/income-approaches/network-coin-tax), a small regular charge on the coins every account holds, as well as from any transaction fees paid to the network.
 
 
 
-**Very low execution & scaling complexity (Score - 5)**
+## Scores
 
-The funds that a user has paid to the network in the form of transaction fees are available as on-chain data. This makes it easy to work out which users have contributed what amount to the network. The main execution consideration is ensuring that the voting power would expire once the users contributions have been spent or a voting power time limit is applied.
-
-
-
-**High fairness for network decisions (Score - 4)**
-
-Tax contributions are going to be less meaningful and less important in the earlier stages of a network when there are fewer use cases and transactions being made by users. Over the long term the importance of transaction fees becomes increasingly relevant for the survival and success of the network. Due to the growing importance of network fees for paying validators it is fair to increasingly weight the network decisions based on the people who are actually using the network and paying for it to be maintained. However tax contributions on their own is not a fair voting power system due to the fact there are also people who have invested their capital into the network. A fairer outcome would be to try and balance the need to respect the capital that people have invested as well as respecting the contributions that people make through transaction fees that help to maintain the network.
-
-
-
-**Very high fairness for treasury decisions (Score - 5)**
-
-In the short term the usage of a tax based voting power would not be immediately fair for situations where there is a genesis allocation to the treasury. The people who invested in the network to make that allocation valuable would have likely made more contributions towards making the coin valuable than any initial transaction fees would have. This is a short term factor as over the long term this initial allocation will be depleted. Over the long term tax contributions would likely be the main driver for funding any ecosystem treasury. Due to this the people that contribute to this are highly valuable for the network as they both pay for the validators and also for the treasury that gets funded. It is fair for these individuals to have voting power to decide on how their own contributions will be spent. This approach would mean the people that contribute the most in terms of transaction fees would just have a direct say in how their funds get spent. This is a fair outcome as they are the ones who contributed these funds and their voting power would just be used to decide how those funds should be best used to maintain and improve the network. A benefit with this approach is that wealthy individuals would not have any perpetual control over the treasury decisions, they would have to contribute financially to the treasury through taxation to have any voting power. Wealthy individuals that don’t use the network regularly would have far less voting power than those that actively use the network and contribute to the treasury. The users that don’t contribute much or anything to the treasury would still get the benefits of a maintained and improved network from the funds that do get spent from the users that have contributed.
+| Factor                           | Score            | Why                                                                              |
+| -------------------------------- | ---------------- | -------------------------------------------------------------------------------- |
+| Execution and scaling complexity | 5                | Tax paid is recorded on-chain                                                    |
+| Fairness for network decisions   | 4                | Rewards those who pay for the network, but needs balancing with invested capital |
+| Fairness for treasury decisions  | 5                | The people who fund the treasury decide how it is spent                          |
+| **Total**                        | **14 out of 15** |                                                                                  |
 
 
 
-**Total score = 14 / 15**
+## Execution and scaling complexity: Very low
+
+The tax each account has paid to the network, whether through a network coin tax or transaction fees, is recorded on-chain. This makes it easy to work out how much each user has contributed. The main design choice is making voting power expire, either once the tax it came from has been spent or after a set time.
+
+
+
+## Fairness for network decisions: High
+
+Tax matters less in a network's early stages, when there are few uses and transactions. Over the long term it becomes essential to the network's survival and success, because it pays the node operators who run the network. It is therefore fair to give increasing weight in network decisions to the people who pay for the network.
+
+Tax contributions on their own are not completely fair, because people have also invested capital in the network. A fairer outcome balances respect for invested capital with respect for the tax people pay. A network coin tax brings the two closer together, because holders pay in proportion to the coins they hold.
+
+
+
+## Fairness for treasury decisions: Very high
+
+In the short term, voting on tax paid is not fully fair while there is a genesis allocation in the treasury. The investors who gave that allocation its value will have contributed more than the first tax payments. This is temporary, because the genesis allocation will eventually run out.
+
+Over the long term, tax is likely to be the treasury's main source of income. The people who pay it fund both the network's running costs and the treasury, so it is fair for them to decide how their own contributions are spent. Nobody gains permanent control: people have voting power only for as long as they keep paying into the treasury. With a network coin tax everyone who holds coins pays, so larger holders who pay more tax get more say, but only in proportion to what they actually pay. If tax were raised only through transaction fees, holders who rarely transact would have little say. Users who pay little or nothing still benefit from a network that is maintained and improved with what others pay.

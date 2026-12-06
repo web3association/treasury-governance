@@ -1,39 +1,47 @@
 ---
-description: Multiple points per proposal based points allocation approach
+description: >-
+  Voters get a fixed number of points for each proposal, such as 5, 10 or 100.
+  Score: 15 out of 20.
 ---
 
 # Multiple points per proposal
 
 <div align="left"><figure><img src="../../../.gitbook/assets/points-per-proposal.png" alt="" width="80"><figcaption></figcaption></figure></div>
 
-**Overview**
-
-Everyone is given the same number of points to allocate to each proposal. The points allocation is a single fixed number. It is not based on the information about the voter, their voting power or any other part of the proposals or decision. Example points allocations could be 5 points, 10 points or 100 points.
+With this approach, every voter gets the same fixed number of points for each proposal, such as 5, 10 or 100. The number does not depend on the voter, their voting power or anything else about the proposals or the decision.
 
 
 
-**High accuracy & expressiveness (Score - 4)**
+## Scores
 
-Having multiple points means voters will be able to express the intensity of their preferences. All voters will also get the same experience. The lower the number the less the expressiveness but the lower the complexity. The main concern with this approach is that it could reduce accuracy outcomes as the voter is not required to compare proposals to decide how they want to allocate their points. They could allocate the full amount of points on each and every proposal. This is good for expressiveness but could come at the cost of reducing accuracy in selecting the most promising proposals.
-
-
-
-**Low voting complexity (Score - 4)**
-
-The voting process would be the same for every decision and for every vote meaning this approach is easy to learn and use repeatedly. Having larger numbers would slightly increase the complexity of allocating the points however not by a large amount.
-
-
-
-**Low voting time required (Score - 4)**
-
-Voters would become familiar with the number of points they can allocate so this would help with reducing the time it takes for voters to participate in each decision.
+| Factor                      | Score            | Why                                                   |
+| --------------------------- | ---------------- | ----------------------------------------------------- |
+| Accuracy and expressiveness | 4                | Expressive, but proposals need not be compared        |
+| Voting complexity           | 4                | The same process for every proposal                   |
+| Time required to take part  | 4                | Voters quickly get used to it                         |
+| Game theory risk            | 3                | Voters who give less than the maximum help bad actors |
+| **Total**                   | **15 out of 20** |                                                       |
 
 
 
-**Moderate game theory risks (Score - 3)**
+## Accuracy and expressiveness: High
 
-Bad actors could benefit from voting behaviour where voters dilute their voting power by only using some of their allocated points on a proposal rather than their full voting power. This behaviour could help to increase the voting power of bad actors as they can benefit from always using their full voting power on any of their proposals.
+Several points let voters show how strongly they feel, and every voter has the same experience. Fewer points mean less expressiveness but less complexity. The main concern is accuracy: voters do not have to compare proposals, and could give every proposal the full amount. That is good for expressiveness, but may make it harder to pick out the most promising proposals.
 
 
 
-**Total score = 15 / 20**
+## Voting complexity: Low
+
+The process is the same for every decision and every proposal, so it is easy to learn and use repeatedly. More points add a little complexity, but not much.
+
+
+
+## Time required to take part: Low
+
+Voters get used to the number of points they can give, which keeps down the time needed for each decision.
+
+
+
+## Game theory risk: Moderate
+
+Bad actors benefit when voters use only some of their points on a proposal rather than their full voting power, because bad actors can always use their full voting power on their own proposals.

@@ -1,39 +1,45 @@
 ---
-description: Single point per proposal based points allocation approach
+description: 'Voters get one point for each proposal. Score: 17 out of 20.'
 ---
 
 # Single point per proposal
 
 <div align="left"><figure><img src="../../../.gitbook/assets/points-per-proposal.png" alt="" width="80"><figcaption></figcaption></figure></div>
 
-**Overview**
-
-Everyone is given a single point they can allocate per proposal. This will often represent their entire voting power that they can use on any proposal decision.
+With this approach, every voter gets a single point for each proposal, which usually carries their full voting power.
 
 
 
-**Low accuracy & expressiveness (Score - 2)**
+## Scores
 
-Voters would be able to vote on any of the proposals that they prefer and allocate a point towards them. This gives the voter some expressiveness to indicate which proposals they prefer but does not enable them to express the intensity of their preferences. The other concern with this approach is around the accuracy of the outcome as it doesn’t force the voter to select the most important proposals. Instead voters could simply decide to approve every proposal that they want to.
-
-
-
-**Very low voting complexity (Score - 5)**
-
-The voting process would be the same for every single decision which makes the voting process simple. Only having one point to allocate means the voting process remains simple. Every voter would get the same experience within a given decision and with any future decisions.
-
-
-
-**Very low voting time required (Score - 5)**
-
-There is only one point to allocate and voters would become familiar with the approach. This approach would keep the time required to participate to a minimum.
+| Factor                      | Score            | Why                                                          |
+| --------------------------- | ---------------- | ------------------------------------------------------------ |
+| Accuracy and expressiveness | 2                | Cannot show strength of feeling, and does not force a choice |
+| Voting complexity           | 5                | One point, the same every time                               |
+| Time required to take part  | 5                | As quick as voting gets                                      |
+| Game theory risk            | 5                | Everyone always uses their full voting power                 |
+| **Total**                   | **17 out of 20** |                                                              |
 
 
 
-**Very low game theory risks (Score - 5)**
+## Accuracy and expressiveness: Low
 
-Bad actors would not get any benefit from diluted voting power as every voter would apply the full voting power on each proposal they approve. Certain voting behaviour would not give these bad actors more influence over others beyond the influence of their own voting power.
+Voters can give a point to any proposal they support, which shows which ones they prefer but not how strongly. Accuracy is also a concern, because voters are not forced to choose the most important proposals and can approve every one they like.
 
 
 
-**Total score = 17 / 20**
+## Voting complexity: Very low
+
+The process is the same for every decision, and with only one point to give, it stays simple. Every voter has the same experience in every decision.
+
+
+
+## Time required to take part: Very low
+
+There is only one point to give, and voters soon get used to it, which keeps the time needed to a minimum.
+
+
+
+## Game theory risk: Very low
+
+Every voter uses their full voting power on each proposal they approve, so bad actors gain nothing from diluted voting power. How other people vote gives bad actors no more influence than their own voting power already provides.

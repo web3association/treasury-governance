@@ -1,39 +1,47 @@
 ---
-description: No maximum allocation approach for per decision points allocation approaches
+description: >-
+  Voters can put all their points on one proposal or spread them across several.
+  Score: 15 out of 20.
 ---
 
 # No maximum allocation
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/maximum-points-none.png" alt="" width="80"><figcaption></figcaption></figure></div>
 
-**Overview**
-
-No maximum allocation means voters can allocate all of their points on one proposal or across multiple proposals. The voter is able to allocate their points exactly as they want to.
+With no maximum allocation, voters can put all their points on one proposal or spread them across several, exactly as they wish.
 
 
 
-**Very high accuracy & expressiveness (Score - 5)**
+## Scores
 
-Voters can allocate their points exactly as they want to whether that’s equally across a number of proposals or incremental amounts over different proposals. This approach is the most expressive as it gives voters full control over how they allocate their points. In terms of accuracy the main issues with this approach is it does not encourage people to vote on enough proposals that would mean filling the available positions. This may or may not be a problem as it would depend on people's voting behaviour in aggregate.
-
-
-
-**Very low voter complexity (Score - 5)**
-
-This approach is very simple for voters to understand as they are given a number of points and they simply allocate them towards any proposals they prefer.
-
-
-
-**Low time required (Score - 4)**
-
-Voters can allocate their points allocation exactly how they want to across the proposals they prefer. This allocation of points would represent their entire voting power so it will be easy for them to utilise all of their points regardless of how they decide to vote as long as they allocate their points.
+| Factor                      | Score            | Why                                            |
+| --------------------------- | ---------------- | ---------------------------------------------- |
+| Accuracy and expressiveness | 5                | Voters allocate points exactly as they wish    |
+| Voting complexity           | 5                | Very simple to understand                      |
+| Time required to take part  | 4                | Easy to use every point, however someone votes |
+| Game theory risk            | 1                | Bad actors gain by concentrating their points  |
+| **Total**                   | **15 out of 20** |                                                |
 
 
 
-**Very high game theory risks (Score - 1)**
+## Accuracy and expressiveness: Very high
 
-Normal voting behaviour could often include people that vote on many proposals that they prefer. This behaviour dilutes their voting power across multiple proposals and gives bad actors a potential advantage where they can consolidate their voting power on one proposal or a small handful of proposals to give themselves the highest probability of influencing the decision outcome. Bad actors could achieve increased influence in many decisions using this simple strategy of consolidating the points they can allocate.
+Voters can allocate their points exactly as they want, whether equally across several proposals or in different amounts. This gives voters full control, making it the most expressive approach. On accuracy, the main issue is that it does not encourage people to vote for enough proposals to fill the available positions. Whether that is a problem depends on how people vote overall.
 
 
 
-**Total score = 15 / 20**
+## Voting complexity: Very low
+
+Voters are given a number of points and simply allocate them to the proposals they prefer.
+
+
+
+## Time required to take part: Low
+
+Voters can allocate their points across the proposals they prefer however they like. Their points represent their full voting power, so they can easily use all of it, whichever way they vote.
+
+
+
+## Game theory risk: Very high
+
+Many honest voters will back several proposals, which dilutes their voting power across them. Bad actors can then put all their voting power on one proposal, or a handful, to give themselves the best chance of swaying the outcome. This simple strategy could give bad actors more influence in many decisions.
