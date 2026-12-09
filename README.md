@@ -1,9 +1,3 @@
----
-description: >-
-  How a Web3 network can share out voting power and run its votes, and which
-  approaches work best.
----
-
 # Overview
 
 <figure><img src=".gitbook/assets/governance-header.png" alt=""><figcaption></figcaption></figure>
