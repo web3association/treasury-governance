@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Governance
+  structure:
+    - type: space
+      key: space-1
+      title: Governance
+      path: governance
+      default: true
+      content:
+        directory: ./governance
