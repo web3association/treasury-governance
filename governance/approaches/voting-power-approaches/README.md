@@ -80,7 +80,7 @@ Nobody is obliged to fund the work that maintains and improves the network, so t
 
 **Tax contributions are the fairest long-term approach**
 
-Over the long term, the tax paid to the network, mainly through a [network coin tax](https://app.gitbook.com/s/ZoHfKJYKPW9AnonUHAUO/approaches/income-approaches/network-coin-tax) and any transaction fees, pays for node operators and funds the treasury. It is fair for the people who pay that tax to have a proportional say in how it is spent.
+Over the long term, the tax paid to the network, mainly through a [network coin tax](https://income.web3treasuries.org/approaches/income-approaches/network-coin-tax) and any transaction fees, pays for node operators and funds the treasury. It is fair for the people who pay that tax to have a proportional say in how it is spent.
 
 
 

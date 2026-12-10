@@ -1,0 +1,93 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Governance",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#765097",
+    "light": "#765097",
+    "dark": "#765097"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Governance",
+        "pages": [
+          "overview"
+        ]
+      },
+      {
+        "group": "Governance approaches",
+        "pages": [
+          {
+            "group": "Voting power approaches compared",
+            "root": "approaches/voting-power-approaches",
+            "pages": [
+              "approaches/voting-power-approaches/voting-power-factors-for-consideration",
+              "approaches/voting-power-approaches/one-person-one-vote",
+              "approaches/voting-power-approaches/wealth-based",
+              "approaches/voting-power-approaches/locked-wealth-based",
+              "approaches/voting-power-approaches/ecosystem-contributions",
+              "approaches/voting-power-approaches/financial-contributions",
+              "approaches/voting-power-approaches/tax-contributions"
+            ]
+          },
+          {
+            "group": "Voting approaches compared",
+            "root": "approaches/voting-approaches",
+            "pages": [
+              "approaches/voting-approaches/voting-factors-for-consideration",
+              "approaches/voting-approaches/plurality-voting",
+              "approaches/voting-approaches/majority-voting",
+              "approaches/voting-approaches/proportional-voting",
+              "approaches/voting-approaches/preference-voting",
+              "approaches/voting-approaches/score-voting"
+            ]
+          },
+          {
+            "group": "Designing score voting",
+            "root": "approaches/score-voting-approaches",
+            "pages": [
+              {
+                "group": "Points allocation approaches compared",
+                "root": "approaches/score-voting-approaches/points-allocation-approaches",
+                "pages": [
+                  "approaches/score-voting-approaches/points-allocation-approaches/points-allocation-factors-for-consideration",
+                  "approaches/score-voting-approaches/points-allocation-approaches/voting-power-per-decision",
+                  "approaches/score-voting-approaches/points-allocation-approaches/number-of-proposals-multiple-points-per-decision",
+                  "approaches/score-voting-approaches/points-allocation-approaches/available-positions-single-points-per-decision",
+                  "approaches/score-voting-approaches/points-allocation-approaches/available-positions-multiple-points-per-decision",
+                  "approaches/score-voting-approaches/points-allocation-approaches/multiple-points-per-decision",
+                  "approaches/score-voting-approaches/points-allocation-approaches/multiple-points-per-proposal",
+                  {
+                    "group": "Maximum points allocation approaches compared",
+                    "root": "approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches",
+                    "pages": [
+                      "approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/maximum-proposal-allocation-factors-for-consideration",
+                      "approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/no-maximum-allocation",
+                      "approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/quadratic-allocation",
+                      "approaches/score-voting-approaches/points-allocation-approaches/maximum-points-allocation-approaches/fixed-maximum-allocation"
+                    ]
+                  },
+                  "approaches/score-voting-approaches/points-allocation-approaches/single-point-per-proposal"
+                ]
+              },
+              "approaches/score-voting-approaches/applying-the-score-voting-examples-to-these-approaches",
+              "approaches/score-voting-approaches/voting-approach-improvement-ideas",
+              "approaches/score-voting-approaches/expressive-approval-voting-with-decision-disapprovals"
+            ]
+          },
+          "approaches/voting-delegation"
+        ]
+      },
+      {
+        "group": "🔗 Related resources",
+        "pages": [
+          "related-resources/treasuries",
+          "related-resources/income",
+          "related-resources/funding"
+        ]
+      }
+    ]
+  }
+}

@@ -6,7 +6,7 @@ description: >-
 
 # How voting power approaches are scored
 
-Each voting power approach is scored out of 5 against the three factors below. All three are treated as very important, so the highest possible total is 15. Income and funding approaches are scored the same way, and the [comparison method](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/running-and-improving-a-treasury/how-approaches-are-compared) is described in full.
+Each voting power approach is scored out of 5 against the three factors below. All three are treated as very important, so the highest possible total is 15. Income and funding approaches are scored the same way, and the [comparison method](https://docs.web3treasuries.org/running-and-improving-a-treasury/how-approaches-are-compared) is described in full.
 
 
 

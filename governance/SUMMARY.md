@@ -41,6 +41,6 @@
 
 ## 🔗 Related resources <a href="#link" id="link"></a>
 
-* [Treasuries](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/qIN4B3DGHPqKOl7e6VuV/)
-* [Income](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/ZoHfKJYKPW9AnonUHAUO/)
-* [Funding](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/8L61e8ulVlk90t5mlQk1/)
+* [Treasuries](https://docs.web3treasuries.org/)
+* [Income](https://income.web3treasuries.org/)
+* [Funding](https://funding.web3treasuries.org/)
