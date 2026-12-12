@@ -10,7 +10,7 @@ description: >-
 
 With majority voting, a proposal must win a majority of the votes, either in the first vote or in a later round.
 
-
+<br>
 
 ## Example voting systems
 
@@ -19,7 +19,7 @@ With majority voting, a proposal must win a majority of the votes, either in the
 * **Exhaustive ballot:** voters cast one vote each. If no proposal has a majority, the one with the fewest votes is eliminated and voting repeats until one proposal has a majority.
 * **Contingent voting:** voters rank proposals, and a proposal with more than 50% of first preferences wins. Otherwise all but the top two are eliminated, and second preferences from the eliminated proposals are added to the remaining two. This is also a form of preference voting.
 
-
+<br>
 
 ## Scores
 
@@ -30,7 +30,7 @@ With majority voting, a proposal must win a majority of the votes, either in the
 | Multiple selection decision suitability | 1               | A majority for every selected proposal is unlikely |
 | **Total**                               | **9 out of 15** |                                                    |
 
-
+<br>
 
 ## Binary decision suitability: Very high
 
@@ -38,7 +38,7 @@ With majority voting, a proposal must win a majority of the votes, either in the
 * **Time required to take part:** binary voting is simple by design, making it one of the quickest systems to take part in.
 * **Voting complexity:** very simple. Voters consider one proposal and choose yes or no, with no comparing or ranking.
 
-
+<br>
 
 ## Single selection decision suitability: Moderate
 
@@ -46,7 +46,7 @@ With majority voting, a proposal must win a majority of the votes, either in the
 * **Time required to take part:** there may be no majority for any one proposal, so several rounds may be needed, which could greatly increase the time voters spend.
 * **Voting complexity:** the more options there are, the harder it is to reach a majority. Preference or score voting can find a winner more quickly than repeated rounds.
 
-
+<br>
 
 ## Multiple selection decision suitability: Very low
 

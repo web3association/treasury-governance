@@ -8,7 +8,7 @@ description: >-
 
 Each voting approach is scored out of 5 on how well it suits three kinds of decision. All three are treated as very important, so the highest possible total is 15. Income and funding approaches are scored the same way, and the [comparison method](https://docs.web3treasuries.org/running-and-improving-a-treasury/how-approaches-are-compared) is described in full.
 
-
+<br>
 
 ## Questions asked for every kind of decision
 
@@ -20,7 +20,7 @@ Suitability for each kind of decision is judged on three questions:
 
 High suitability scores 5, and low suitability scores 1.
 
-
+<br>
 
 ## Binary decision suitability
 
@@ -34,7 +34,7 @@ A binary decision has a single proposal and two options, so the outcome is eithe
   * **Policy or constitution change:** updating an on-chain document that sets out how the network governs itself beyond its on-chain parameters.
   * **Enabling and disabling features:** switching network features on or off.
 
-
+<br>
 
 ## Single selection decision suitability
 
@@ -52,7 +52,7 @@ A single selection decision has several proposals, but only one can succeed.
   * **Participation and usage rewards:** what people receive for actions such as voting.
   * **Funding process parameters:** for example, how long each phase lasts and which voting thresholds are used.
 
-
+<br>
 
 ## Multiple selection decision suitability
 

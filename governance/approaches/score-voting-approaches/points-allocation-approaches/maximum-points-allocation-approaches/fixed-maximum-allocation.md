@@ -10,7 +10,7 @@ description: >-
 
 With a fixed maximum allocation, voters can give each proposal up to a set number of points. They must either spread their points across several proposals or leave some unused.
 
-
+<br>
 
 ## Scores
 
@@ -22,25 +22,25 @@ With a fixed maximum allocation, voters can give each proposal up to a set numbe
 | Game theory risk            | 3                | A risk only when voters spread their points too thinly |
 | **Total**                   | **14 out of 20** |                                                        |
 
-
+<br>
 
 ## Accuracy and expressiveness: Moderate
 
 A cap on each proposal means voters can only partly express how strongly they feel. With multiple points, they can show weaker support by giving fewer than the maximum. Voters can still spread their points across as many proposals as they wish, up to the cap on each. Setting the cap based on the number of positions to fill could encourage voters to back enough proposals to fill them.
 
-
+<br>
 
 ## Voting complexity: Low
 
 Voters are given a number of points and allocate them to the proposals they prefer, up to the cap on each. Encouraging voters to spread their points adds some complexity for those who want to use them all. However people vote, their full voting power is used, so they do not need to think about how their voting habits affect their influence.
 
-
+<br>
 
 ## Time required to take part: Low
 
 Voters can allocate their points much as they like until they reach the cap on each proposal. Voters who would have concentrated their points may need to spend extra time finding other proposals to back.
 
-
+<br>
 
 ## Game theory risk: Moderate
 

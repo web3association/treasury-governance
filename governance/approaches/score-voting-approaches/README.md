@@ -8,13 +8,13 @@ description: >-
 
 [Score voting](../voting-approaches/score-voting.md) scored highest of the voting approaches, but there are many ways to set it up. Breaking it into its parts, how points are given out, which options voters can choose and how winners are decided, shows which designs suit a Web3 network best. The comparisons focus mainly on decisions with several proposals, where one or more are selected.
 
-
+<br>
 
 ## Allocating points
 
 Voters could be given different numbers of points to spend on proposals, either for each proposal or for the whole decision. [Points allocation approaches compared](points-allocation-approaches/) scores seven ways of doing this. A single point per proposal came out as one of the most effective: it keeps voting simple and quick, and stops bad actors gaining an advantage from how other people vote.
 
-
+<br>
 
 ## Voting options
 
@@ -24,7 +24,7 @@ Voting options decide how voters can use their points and voting power: to appro
 * **Disapproval only.** Points can only be used to disapprove proposals. This has similar strengths and weaknesses to approval only. It could suit decisions with more positions to fill than proposals submitted, where it is easier to reject the worst proposals than to approve a long list.
 * **Approval and disapproval.** Points can be used either way. This is more expressive but takes slightly longer, because voters consider both. Its main problem is that bad actors have every reason to vote down competing proposals, which increases their influence, and honest voting does not cancel this out. It could suit decisions where voters are public, or where there is more confidence that they will not vote maliciously.
 
-
+<br>
 
 ## Deciding the winners
 
@@ -36,11 +36,11 @@ Points can be added up in different ways to decide which proposals win. A total 
 
 [How common score voting systems are built](applying-the-score-voting-examples-to-these-approaches.md) shows which of these choices well-known score voting systems use.
 
-
+<br>
 
 ## Recommended approach
 
-
+<br>
 
 **Starting point**
 
@@ -50,13 +50,13 @@ The comparisons point to a simple starting point:
 * **Approval only.** Voters can only approve proposals, so bad actors cannot vote down every proposal but their own.
 * **Total score.** The proposals with the highest total scores win.
 
-
+<br>
 
 **Improving the starting point**
 
 The starting point has weaknesses. Voters cannot show how strongly they feel, and there is no good way to register disagreement. [Ideas for improving score voting](voting-approach-improvement-ideas.md) explores ways to fix this.
 
-
+<br>
 
 **The final approach**
 

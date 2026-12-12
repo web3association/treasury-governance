@@ -8,7 +8,7 @@ description: >-
 
 Each maximum points allocation approach is scored out of 5 against the four factors below. All four are treated as very important, so the highest possible total is 20. Income and funding approaches are scored the same way, and the [comparison method](https://docs.web3treasuries.org/running-and-improving-a-treasury/how-approaches-are-compared) is described in full.
 
-
+<br>
 
 ## Accuracy and expressiveness
 
@@ -18,7 +18,7 @@ Encouraging or limiting how voters allocate their points can affect how accurate
 * **Questions asked:** How does the approach affect how voters can allocate their points? Does it encourage or stop normal or desirable ways of voting? Can voters express exactly what they prefer? How accurate an outcome could it lead to?
 * **Scoring:** high accuracy and expressiveness scores 5, and low accuracy and expressiveness scores 1.
 
-
+<br>
 
 ## Voting complexity
 
@@ -28,7 +28,7 @@ How many points a voter can give each proposal, and how that affects their votin
 * **Questions asked:** How complex is it to allocate points across the proposals in each decision? Does the approach limit or discourage how voters take part?
 * **Scoring:** low complexity scores 5, and high complexity scores 1.
 
-
+<br>
 
 ## Time required to take part
 
@@ -38,7 +38,7 @@ How many points a voter can give each proposal can affect how long it takes to v
 * **Questions asked:** How long would it take to allocate points in a decision? What happens if many decisions use this approach?
 * **Scoring:** little time scores 5, and a lot of time scores 1.
 
-
+<br>
 
 ## Game theory risk
 

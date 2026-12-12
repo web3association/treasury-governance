@@ -10,7 +10,7 @@ description: >-
 
 With tax contributions, voting power depends on how much tax someone has paid to the network. It is sometimes described as a tax timocracy. Over the long term, a network relies on tax to pay for its maintenance and to fund its treasury, so tax paid becomes an increasingly relevant measure of who supports it. That tax can come from a [network coin tax](https://income.web3treasuries.org/approaches/income-approaches/network-coin-tax), a small regular charge on the coins every account holds, as well as from any transaction fees paid to the network.
 
-
+<br>
 
 ## Scores
 
@@ -21,13 +21,13 @@ With tax contributions, voting power depends on how much tax someone has paid to
 | Fairness for treasury decisions  | 5                | The people who fund the treasury decide how it is spent                          |
 | **Total**                        | **14 out of 15** |                                                                                  |
 
-
+<br>
 
 ## Execution and scaling complexity: Very low
 
 The tax each account has paid to the network, whether through a network coin tax or transaction fees, is recorded on-chain. This makes it easy to work out how much each user has contributed. The main design choice is making voting power expire, either once the tax it came from has been spent or after a set time.
 
-
+<br>
 
 ## Fairness for network decisions: High
 
@@ -35,7 +35,7 @@ Tax matters less in a network's early stages, when there are few uses and transa
 
 Tax contributions on their own are not completely fair, because people have also invested capital in the network. A fairer outcome balances respect for invested capital with respect for the tax people pay. A network coin tax brings the two closer together, because holders pay in proportion to the coins they hold.
 
-
+<br>
 
 ## Fairness for treasury decisions: Very high
 

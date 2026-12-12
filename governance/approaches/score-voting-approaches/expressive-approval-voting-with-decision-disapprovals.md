@@ -15,7 +15,7 @@ Approval voting works for single selection decisions, where one proposal is appr
 * **Confidence levels** on both approvals and disapprovals, so that voters can show how sure they are.
 * **A decision disapproval option**, for when voters disagree with some or all of the proposals and would rather the decision was abandoned or revisited later.
 
-
+<br>
 
 ## Advantages
 
@@ -25,7 +25,7 @@ Approval voting works for single selection decisions, where one proposal is appr
 * **One approach for every decision.** The same structure of approval and disapproval options with confidence levels works for nearly every decision a Web3 network makes: binary, single selection and multiple selection. A single, simple approach makes it easier and quicker for voters to learn and take part.
 * **Voters choose their experience.** Nobody has to use the expressive version. A simple version could offer just approve and disapprove on every proposal, while the expressive version adds confidence levels and feedback. A simple setting would let each voter choose, so those who want to vote quickly can, and those who want to say more can too.
 
-
+<br>
 
 ## Expressive binary voting
 

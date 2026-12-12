@@ -10,7 +10,7 @@ description: >-
 
 With ecosystem contributions, voting power depends on the work someone has contributed to the ecosystem, such as code, designs, documentation improvements or events.
 
-
+<br>
 
 ## Scores
 
@@ -21,19 +21,19 @@ With ecosystem contributions, voting power depends on the work someone has contr
 | Fairness for treasury decisions  | 2               | A few contributors would decide how everyone else's money is spent         |
 | **Total**                        | **5 out of 15** |                                                                            |
 
-
+<br>
 
 ## Execution and scaling complexity: Very high
 
 People can contribute to an ecosystem in a huge number of ways. Capturing all of them, and valuing them in a way that scales to a large population, would be very difficult. To be fair and legitimate as the main approach, it would have to count everyone's contributions across the whole ecosystem. That would be very hard to automate and would need continual moderation, which makes the system easier to game at scale. Contributions that are easy to verify could still be built into other approaches for relevant decisions.
 
-
+<br>
 
 ## Fairness for network decisions: Low
 
 People who maintain and improve the ecosystem should be paid for their work. If they have been paid fairly, it makes less sense to also give them voting power over network parameters, because that ignores the capital people invested and the tax they paid to keep the network running. Parts of this approach could still be used for certain decisions.
 
-
+<br>
 
 ## Fairness for treasury decisions: Low
 

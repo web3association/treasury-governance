@@ -8,7 +8,7 @@ description: >-
 
 The [recommended starting point for score voting](./) is simple and hard to exploit, but voters cannot register disagreement or show how strongly they feel. The ideas below address both.
 
-
+<br>
 
 ## A decision disapproval option
 
@@ -18,17 +18,17 @@ Instead, voters could disapprove the decision as a whole rather than approving a
 
 The disapproval could succeed if it receives more voting power than any proposal. Alternatively, a higher threshold could be set, such as a majority of more than 50%.
 
-
+<br>
 
 **Low game theory risk**
 
 To vote against the whole decision, bad actors would also have to disapprove their own proposals, and a decision disapproval only succeeds if enough voting power agrees. Bad actors could disapprove every decision out of malice, but they could cause similar harm by voting for poor proposals. Crucially, a disapproved decision gives bad actors no extra money or influence over the network.
 
-
+<br>
 
 ## More expressive voting
 
-
+<br>
 
 **An informational disapproval option**
 
@@ -36,7 +36,7 @@ When points are given per proposal, a disapproval option with voting power lets 
 
 <div align="left"><figure><img src="../../.gitbook/assets/approval-disapproval-options.png" alt="" width="563"><figcaption></figcaption></figure></div>
 
-
+<br>
 
 **Confidence levels**
 
@@ -44,7 +44,7 @@ A single point per proposal does not let voters show how strongly they feel. Vot
 
 <div align="left"><figure><img src="../../.gitbook/assets/approval-disapproval-confidence-variant-options.png" alt="" width="563"><figcaption></figcaption></figure></div>
 
-
+<br>
 
 **Optional feedback**
 
@@ -73,7 +73,7 @@ Each decision should set out its own list of likely reasons, so that voters can 
 
 <figure><img src="../../.gitbook/assets/approval-disapproval-feedback-examples.png" alt=""><figcaption></figcaption></figure>
 
-
+<br>
 
 **Limiting misuse of disapprovals**
 

@@ -10,7 +10,7 @@ description: >-
 
 With proportional voting, the outcome is shared out in proportion to the votes each proposal receives.
 
-
+<br>
 
 ## Example voting systems
 
@@ -18,7 +18,7 @@ With proportional voting, the outcome is shared out in proportion to the votes e
 * **Mixed-member proportional representation (MMP):** voters usually have two votes, one for a candidate in their district and one for a party list. The party vote decides each party's share of seats. It combines proportional representation with first-past-the-post, and may add seats so the result closely matches each party's share of the vote.
 * **Additional member system (AMS):** similar to MMP, but balances local representation with overall proportionality and usually uses a fixed number of seats.
 
-
+<br>
 
 ## Scores
 
@@ -29,19 +29,19 @@ With proportional voting, the outcome is shared out in proportion to the votes e
 | Multiple selection decision suitability | 2               | Can suit choosing groups, but centralises who is chosen |
 | **Total**                               | **4 out of 15** |                                                         |
 
-
+<br>
 
 ## Binary decision suitability: Very low
 
 A binary decision needs a yes or no outcome, so a proportional outcome is not relevant: it amounts to a majority decision.
 
-
+<br>
 
 ## Single selection decision suitability: Very low
 
 The example single selection decisions all need one outcome, not a proportional one. Most could not have several winning outcomes shared out in proportion.
 
-
+<br>
 
 ## Multiple selection decision suitability: Low
 
