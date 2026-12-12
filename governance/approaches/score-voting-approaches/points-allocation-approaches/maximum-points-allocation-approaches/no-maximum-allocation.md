@@ -10,7 +10,7 @@ description: >-
 
 With no maximum allocation, voters can put all their points on one proposal or spread them across several, exactly as they wish.
 
-
+<br>
 
 ## Scores
 
@@ -22,25 +22,25 @@ With no maximum allocation, voters can put all their points on one proposal or s
 | Game theory risk            | 1                | Bad actors gain by concentrating their points  |
 | **Total**                   | **15 out of 20** |                                                |
 
-
+<br>
 
 ## Accuracy and expressiveness: Very high
 
 Voters can allocate their points exactly as they want, whether equally across several proposals or in different amounts. This gives voters full control, making it the most expressive approach. On accuracy, the main issue is that it does not encourage people to vote for enough proposals to fill the available positions. Whether that is a problem depends on how people vote overall.
 
-
+<br>
 
 ## Voting complexity: Very low
 
 Voters are given a number of points and simply allocate them to the proposals they prefer.
 
-
+<br>
 
 ## Time required to take part: Low
 
 Voters can allocate their points across the proposals they prefer however they like. Their points represent their full voting power, so they can easily use all of it, whichever way they vote.
 
-
+<br>
 
 ## Game theory risk: Very high
 

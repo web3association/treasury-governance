@@ -8,7 +8,7 @@ description: >-
 
 Voting delegation is an important part of a voting system that meets the needs and preferences of every voter.
 
-
+<br>
 
 ## Why delegation is inevitable
 
@@ -20,7 +20,7 @@ A Web3 network should therefore let anyone delegate their voting power to others
 
 Delegation data could be very valuable for understanding governance, for example by showing what share of voting power is delegated for each type of decision.
 
-
+<br>
 
 ## Why delegation needs to be flexible
 
@@ -34,13 +34,13 @@ Web3 networks benefit from simply making it easy for people to delegate their vo
 
 People might like to split their voting power between several people for the same decision, or to delegate to one person or group per decision. Whatever they prefer, the easier it is to see how people vote, the easier it is to understand participation and usage.
 
-
+<br>
 
 ## Ways to delegate
 
 The simplest approach is to let someone delegate all their voting power to one other person. But that gives voters little control. They might want to vote on some decisions themselves, let one person vote on others, and leave the rest to a friend they trust. Voters benefit from being able to delegate their voting power exactly as they want.
 
-
+<br>
 
 **Priority-ranked delegation**
 
@@ -48,7 +48,7 @@ A voter could delegate to people in order of priority. For example, they could d
 
 A voter's own vote would usually take top priority by default. Someone who delegates to another person usually agrees with that person's decisions, which is why they chose them. When they disagree, they can cast their own vote, which takes priority. Voters then only need to step in when their view differs from their delegate's.
 
-
+<br>
 
 **Percentage-weighted delegation**
 
@@ -56,7 +56,7 @@ Voting power could be split between several people, such as a large share to one
 
 If a delegate does not vote, the voting power they would have used could be shared among the delegates who did, in proportion to their shares. This makes sure a voter's voting power is always fully used.
 
-
+<br>
 
 **Averaged-outcome delegation**
 
@@ -64,19 +64,19 @@ Voting power could follow the average outcome of the people someone delegates to
 
 This approach needs voters to delegate to an odd number of people, and in decisions with several options there may still be no majority among the delegates. Percentage-weighted delegation avoids both problems, so it is better in many cases.
 
-
+<br>
 
 ## Grouping decisions for delegation
 
 A good delegation system lets people delegate their voting power as precisely as they want, so the finer the control over what they delegate, the better.
 
-
+<br>
 
 **Defined decision types**
 
 The network's main job in supporting delegation is to define each type of decision clearly. In programming this is often done with an enum, where each type of decision is given a fixed value. If every governance decision has a defined type, voters can be given full control over delegating their voting power for each type.
 
-
+<br>
 
 **Single-tier groupings**
 
@@ -84,7 +84,7 @@ Once each decision has a defined type, types can be grouped under headings. For 
 
 The network does not need to create or manage these groupings. Wallets could let people make their own groupings or use other people's. As long as decision types are clearly defined, many different groupings are possible, and they help people delegate quickly rather than choosing each decision type by hand.
 
-
+<br>
 
 **Multiple-tier groupings**
 

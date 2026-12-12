@@ -8,7 +8,7 @@ description: >-
 
 Each voting power approach is scored out of 5 against the three factors below. All three are treated as very important, so the highest possible total is 15. Income and funding approaches are scored the same way, and the [comparison method](https://docs.web3treasuries.org/running-and-improving-a-treasury/how-approaches-are-compared) is described in full.
 
-
+<br>
 
 ## Execution and scaling complexity
 
@@ -18,7 +18,7 @@ How voting power is calculated and shared out affects how hard a voting system i
 * **Questions asked:** How complex is the approach to run? Can it be fully automated, or does it need moderation? Can voters game it to increase their voting power? Can it scale and stay legitimate, secure and robust over the long term?
 * **Scoring:** low complexity scores 5, and high complexity scores 1.
 
-
+<br>
 
 ## Fairness for network decisions
 
@@ -28,7 +28,7 @@ Changes to network parameters affect every user, and can lead to big improvement
 * **Questions asked:** Are people treated equally and fairly? Is the approach suitable for network decisions? Does it disadvantage some people? Is anyone excluded who should be able to take part? Can anyone take part without needing permission?
 * **Scoring:** high fairness scores 5, and low fairness scores 1.
 
-
+<br>
 
 ## Fairness for treasury decisions
 

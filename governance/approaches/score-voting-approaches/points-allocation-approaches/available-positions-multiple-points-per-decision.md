@@ -10,7 +10,7 @@ description: >-
 
 With this approach, the number of positions that can be filled is multiplied by a set number of points, such as 10 or 100, to give each voter's points. This gives voters more freedom in how they allocate them. As with one point per available position, the number of positions often has to be estimated, by dividing the total budget by the average amount requested.
 
-
+<br>
 
 ## Scores
 
@@ -22,25 +22,25 @@ With this approach, the number of positions that can be filled is multiplied by 
 | Game theory risk            | 3                | Thinly spread points help bad actors                 |
 | **Total**                   | **14 out of 20** |                                                      |
 
-
+<br>
 
 ## Accuracy and expressiveness: High
 
 Several points per position let voters show how strongly they feel, and limiting the points to the number of positions can help make outcomes accurate. If voters spread their points across too many proposals, accuracy suffers, because they are not pushed to concentrate on the most important ones.
 
-
+<br>
 
 ## Voting complexity: Moderate
 
 This is slightly more complex than one point per available position, because voters must think about how strongly to back each proposal. Voters do get the same experience in every decision.
 
-
+<br>
 
 ## Time required to take part: Low
 
 Voting takes slightly longer than with one point per available position, as voters have more points to allocate across the same proposals and more to think about.
 
-
+<br>
 
 ## Game theory risk: Moderate
 

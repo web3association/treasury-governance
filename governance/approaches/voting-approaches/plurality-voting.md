@@ -10,7 +10,7 @@ description: >-
 
 With plurality voting, the proposal with the most votes wins, whether or not it has a majority.
 
-
+<br>
 
 ## Example voting systems
 
@@ -19,7 +19,7 @@ With plurality voting, the proposal with the most votes wins, whether or not it 
 * **Single non-transferable vote (SNTV):** each voter casts one vote in a decision with several positions, and the proposals with the most votes fill them.
 * **Limited voting:** each voter has fewer votes than there are positions to fill, and the proposals with the most votes fill them. This is also a form of proportional voting.
 
-
+<br>
 
 ## Scores
 
@@ -30,13 +30,13 @@ With plurality voting, the proposal with the most votes wins, whether or not it 
 | Multiple selection decision suitability | 4               | Voters back the proposals they choose without reviewing them all |
 | **Total**                               | **9 out of 15** |                                                                  |
 
-
+<br>
 
 ## Binary decision suitability: Very low
 
 With only two options and one winner, plurality voting becomes majority voting, so it is not a suitable choice for a binary decision. Time and complexity are therefore not relevant.
 
-
+<br>
 
 ## Single selection decision suitability: High
 
@@ -44,7 +44,7 @@ With only two options and one winner, plurality voting becomes majority voting, 
 * **Time required to take part:** this should be the quickest approach, because no majority is needed. Voters choose the options they prefer, and a single round produces an outcome.
 * **Voting complexity:** one of the least complex approaches. Voters simply say yes or no to each proposal, with no ranking or scoring, and complexity barely grows as the number of options increases.
 
-
+<br>
 
 ## Multiple selection decision suitability: High
 

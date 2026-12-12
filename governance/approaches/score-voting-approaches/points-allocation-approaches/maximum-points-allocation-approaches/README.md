@@ -10,7 +10,7 @@ When points are given per proposal, voters have the same number of points for ev
 
 With no cap, voting is simple and quick to understand, but it creates a serious opening for bad actors: they can concentrate all their points on one proposal while honest voters spread theirs across several. Quadratic allocations and fixed maximums both reduce this risk, but each affects how expressive, simple and quick voting is, and each leaves some risk behind.
 
-
+<br>
 
 ## The three approaches
 
@@ -18,7 +18,7 @@ With no cap, voting is simple and quick to understand, but it creates a serious 
 * [**Quadratic allocation**](quadratic-allocation.md)**.** Each extra point on the same proposal costs more than the last, rising quadratically.
 * [**Fixed maximum allocation**](fixed-maximum-allocation.md)**.** Voters can give each proposal up to a set number of points.
 
-
+<br>
 
 ## Scores
 
@@ -32,23 +32,23 @@ Each approach is scored out of 5 on four factors, all treated as very important,
 | Quadratic allocation     | 4                           | 2                 | 4             | 2                | 12    |
 | Fixed maximum allocation | 3                           | 4                 | 4             | 3                | 14    |
 
-
+<br>
 
 ## Main findings
 
-
+<br>
 
 **No maximum is simple and quick, but easy for bad actors to exploit**
 
 Voters can allocate their points exactly as they like, which makes this the simplest approach. But whenever honest voters spread their points across several proposals, bad actors gain an edge by putting all of theirs on one.
 
-
+<br>
 
 **Quadratic allocation reduces some risk but adds complexity**
 
 Bad actors gain less from concentrating their points. But if honest voters concentrate their points, or spread them too thinly, bad actors can still exploit that. Voters also have to keep thinking about how their voting power shrinks each time they add points to the same proposal, so anyone who wants to show a strong preference loses voting power.
 
-
+<br>
 
 **A fixed maximum reduces risk but limits expressiveness**
 

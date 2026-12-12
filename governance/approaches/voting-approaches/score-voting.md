@@ -10,7 +10,7 @@ description: >-
 
 Score voting, also known as evaluative or cardinal voting, lets voters show how strongly they feel by giving each proposal a score. Instead of choosing one proposal or ranking them, voters rate each proposal on its own against a set scale. [Designing score voting](../score-voting-approaches/) explores how to set it up.
 
-
+<br>
 
 ## Example voting systems
 
@@ -28,7 +28,7 @@ Score voting, also known as evaluative or cardinal voting, lets voters show how 
 * **Weighted voting:** votes are weighted by criteria such as shares held in a company or the population of a constituency. This is also a form of plurality voting.
 * **STAR voting (score then automatic runoff):** voters score each proposal, such as from 0 to 5, and the top two go to an automatic runoff, which the proposal preferred by most voters wins. This is also a form of preference voting.
 
-
+<br>
 
 ## Scores
 
@@ -39,7 +39,7 @@ Score voting, also known as evaluative or cardinal voting, lets voters show how 
 | Multiple selection decision suitability | 5                | Voters back several proposals as strongly as they wish     |
 | **Total**                               | **15 out of 15** |                                                            |
 
-
+<br>
 
 ## Binary decision suitability: Very high
 
@@ -47,7 +47,7 @@ Score voting, also known as evaluative or cardinal voting, lets voters show how 
 * **Time required to take part:** slightly slower than a simple yes-or-no vote, since voters give a more exact opinion, but they still consider just one proposal and pick a score.
 * **Voting complexity:** there is no comparing or ranking. Voters consider one proposal and choose a score. It is only slightly more complex than a yes-or-no vote, and much more expressive.
 
-
+<br>
 
 ## Single selection decision suitability: Very high
 
@@ -55,7 +55,7 @@ Score voting, also known as evaluative or cardinal voting, lets voters show how 
 * **Time required to take part:** voters score the options they choose and can ignore the rest, without comparing every proposal. They decide how much time to spend, and can still give accurate views on the proposals they had time to read.
 * **Voting complexity:** stays low, because scores are added up to produce a fair outcome, and voters do not need to rank or compare every option.
 
-
+<br>
 
 ## Multiple selection decision suitability: Very high
 

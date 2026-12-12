@@ -13,7 +13,7 @@ Score voting can be broken into four design choices, each compared separately:
 * **Voting options:** whether voters can approve, disapprove or both. See [designing score voting](./).
 * **Winning rule:** how points are added up to decide the winners, by total, average or median score.
 
-
+<br>
 
 ## The systems mapped
 

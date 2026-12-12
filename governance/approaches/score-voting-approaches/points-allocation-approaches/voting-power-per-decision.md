@@ -8,7 +8,7 @@ description: 'Each voter''s points match their voting power. Score: 11 out of 20
 
 With this approach, each voter's voting power decides how many points they have to allocate in a decision.
 
-
+<br>
 
 ## Scores
 
@@ -20,25 +20,25 @@ With this approach, each voter's voting power decides how many points they have 
 | Game theory risk            | 3                | Thinly spread points help bad actors                     |
 | **Total**                   | **11 out of 20** |                                                          |
 
-
+<br>
 
 ## Accuracy and expressiveness: Moderate
 
 Voters with little voting power may struggle to express their preferences, because they have few points, perhaps too few to split across several proposals. Voters with a lot of voting power can spread their points across many proposals. One benefit is that each voter's influence is easy to see, because their points equal their voting power.
 
-
+<br>
 
 ## Voting complexity: High
 
 Every voter has a different experience, because each has a different amount of voting power. Voting power also changes over time, so a voter's own experience keeps changing, and they must rethink how to allocate their points in each decision.
 
-
+<br>
 
 ## Time required to take part: Moderate
 
 Voters with little voting power have few points and need less time. Voters with a lot of voting power may need much longer to decide how to distribute their points, though they can be more precise. On average, the time needed rises as the number of points rises. Voters with the most voting power could also give a few favourite proposals a large share quickly, without much thought about the others.
 
-
+<br>
 
 ## Game theory risk: Moderate
 
