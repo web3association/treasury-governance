@@ -84,13 +84,27 @@
         ]
       },
       {
-        "group": "🔗 Related resources",
+        "group": "🔗 Related topics",
         "pages": [
-          "related-resources/treasuries",
-          "related-resources/income",
-          "related-resources/funding"
+          "related-topics/treasuries",
+          "related-topics/income",
+          "related-topics/funding"
         ]
       }
     ]
-  }
+  },
+  "redirects": [
+    {
+      "source": "/related-resources/funding",
+      "destination": "/related-topics/funding"
+    },
+    {
+      "source": "/related-resources/income",
+      "destination": "/related-topics/income"
+    },
+    {
+      "source": "/related-resources/treasuries",
+      "destination": "/related-topics/treasuries"
+    }
+  ]
 }
