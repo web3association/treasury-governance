@@ -39,7 +39,7 @@
   * [Expressive approval voting with decision disapprovals](approaches/score-voting-approaches/expressive-approval-voting-with-decision-disapprovals.md)
 * [Designing voting delegation](approaches/voting-delegation.md)
 
-## 🔗 Related resources <a href="#link" id="link"></a>
+## 🔗 Related topics <a href="#link" id="link"></a>
 
 * [Treasuries](https://docs.web3treasuries.org/)
 * [Income](https://income.web3treasuries.org/)
